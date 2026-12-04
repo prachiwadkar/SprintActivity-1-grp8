@@ -10,9 +10,18 @@ import org.springframework.web.bind.annotation.RestController;
 public class Hello {
 
     @GetMapping("/hello")
-    public String welcome() {
+    public String Welcome() {
         return "<h1> Hello Ujjval </h1> ";
     }
+
+
+    @GetMapping("/login")
+    public String login()
+    {
+        return "<h1> Hello Login Page </h1>";
+    }
+
+
 
 
 }
